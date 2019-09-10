@@ -54,5 +54,10 @@ qiime tools import \
 --input-path tax.txt \
 --output-path taxonomy.qza
 
+qiime tools import \
+--input-path rep-seqs.fna \
+--type 'FeatureData[Sequence]' \
+--output-path rep-seqs.qza
+
 from https://forum.qiime2.org/t/importing-dada2-and-phyloseq-objects-to-qiime-2/4683
 
